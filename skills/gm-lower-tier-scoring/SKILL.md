@@ -39,11 +39,11 @@ Geography is not scored. It only breaks ties (NY metro, resort towns and affluen
 | Score | Tier | Route |
 |---|---|---|
 | 65 and above | **B** | Rep follow-up: HubSpot record with owner = the brand's rep, a short custom note, and a call or Calendly ask. Candidate for a lighter `gm-retailer-pitch` run if the rep wants one. |
-| 45-64 | **C** | Automated outbound only (Smartlead sequence, per-brand). Use the sample-request form as the intent filter. A rep sees the lead only after a positive reply. |
-| 25-44 | **D** | No outreach. Park in a re-engagement list (a 3-6 month nurture touch at most). |
+| 45-64 | **C** | Automated outbound (Smartlead sequence, per-brand). Use the sample-request form as the intent filter. A rep sees the lead only after a positive reply. |
+| 25-44 | **D** | Automated outbound, same as C (Adam, Dec 10: "we reach out to C and D tier leads"). Lower priority than C, so it goes in later waves. Reps see it only after a positive reply. |
 | below 25, or a hard rule hit | **Hold / Exclude** | No outreach. Listed with the reason. |
 
-**Positive-reply upgrade:** a Tier C lead that replies yes or fills the sample form moves to Tier B and goes to the rep.
+**Positive-reply upgrade:** a Tier C or D lead that replies yes or fills the sample form moves to Tier B and goes to the rep.
 
 **Intent form (Josephine's idea, Dec 7):** use a different sample-request form per brand or category with BANT-style questions (timeline, budget, "will you sell this at your shop?"). Time-wasters do not fill it out. Place it in every step of the Tier C sequence.
 

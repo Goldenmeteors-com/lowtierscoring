@@ -1,0 +1,1 @@
+{"name": "gm-lower-tier-scoring", "description": "Golden Meteors lower-tier account scoring: for any prospect NOT already handled as a Tier A / custom-pitch retailer, score it 0-100 against ONE brand's fit rules (all 20 brands in one skill), assign Tier B / C / D / Hold, and return the outreach route (rep call, automated sequence, or none) with a one-line evidence trail."}
